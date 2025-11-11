@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 20px; }
+input, textarea, button { display: block; margin: 10px 0; width: 100%; }
+ul { list-style-type: none; padding: 0; }
+li { border: 1px solid #ddd; padding: 10px; margin: 10px 0; }
